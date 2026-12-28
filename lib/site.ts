@@ -13,10 +13,11 @@ export const site = {
   locale: "en_IN",
 
   phones: [
-    { display: "+91 95627 03606", tel: "+919562703606", whatsapp: true },
+    { display: "+91 95627 03606", tel: "+919562703606", whatsapp: false },
     { display: "+91 85940 03606", tel: "+918594003606", whatsapp: false },
+    { display: "+91 95624 26347", tel: "+919562426347", whatsapp: true },
   ],
-  whatsappNumber: "919562703606",
+  whatsappNumber: "919562426347",
   whatsappMessage: "Hi, I'd like to know about your new collection",
 
   address: {
